@@ -91,12 +91,44 @@ Different from adjacent skills: Unlike psychological-hook-framework which focuse
 
 ## B — Boundary
 
-Do NOT use this skill when:
+### **DO NOT use this skill when:**
 - Creating content where originality is legally required (trademarked formats, patented content)
 - Working with audiences that value authenticity over proven structures
 - The format requires specific credentials or expertise you don't possess
 - Quick testing is needed - format analysis takes 2-4 hours per format
 - You're unwilling to copy exactly without modifications
+
+### **ERROR RECOVERY & TROUBLESHOOTING**
+
+**🔧 If You Can't Find Viral Content (Format Discovery Issues):**
+- **Fallback**: Use "competitor analysis" instead - analyze top 3 competitors' best-performing posts
+- **Alternative**: Search for "industry standards" - established content patterns in your niche
+- **Emergency**: Use "evergreen formats" - proven structures that work across time periods
+- **Time-saver**: Use free tools like TikTok Creative Center, Instagram Insights, or YouTube Analytics
+
+**🔧 If Platform Restrictions Prevent Exact Reproduction:**
+- **Adaptation**: Maintain structural blueprint while adjusting for platform constraints
+- **Platform-specific rules**: TikTok (15-60s), Instagram (9-90s), YouTube (under 60s)
+- **Preserve core elements**: Hook timing, emotional trigger, and story arc structure
+- **Compromise**: Visual elements can change, but pacing and sequence must remain identical
+
+**🔧 If Performance Doesn't Meet Expectations (Post-Publication):**
+- **Diagnostic checklist**: Check audio levels, video quality, posting time, and hashtag relevance
+- **A/B testing**: Try same format with different hooks while maintaining structure
+- **Timing adjustment**: Repost during different time windows (6-9 AM, 5-8 PM)
+- **Platform shift**: If one platform underperforms, try the exact format on another platform
+
+**🔧 If Time Constraints Are Tight:**
+- **Quick version**: Focus on Step 1 + Step 3 (skip detailed analysis)
+- **Template approach**: Use pre-built format templates for common niches
+- **Batch processing**: Create multiple variations of one format in single session
+- **Minimum viable format**: 30-second version of proven structure with key elements only
+
+**🔧 If Audience Reacts Negatively to Format Stealing:**
+- **Authenticity bridge**: Add "I was inspired by [creator]" to give credit
+- **Educational framing**: "Here's why this format works so well for [niche]"
+- **Value addition**: Add unique insights or expertise within the proven structure
+- **Transparency**: "I tested this proven format to see what resonates with you"
 
 Failure modes mentioned by author: The "creativity trap" where people try to improve proven formats instead of copying them exactly, and "format jumping" where creators abandon successful formats too quickly instead of scaling them.
 
