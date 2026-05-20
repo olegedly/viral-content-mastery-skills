@@ -48,12 +48,28 @@ Different from adjacent skills: Unlike psychological-hook-framework which focuse
 ## E — Execution
 
 **Step 1: Format Discovery**
+
+**📥 INPUT REQUIREMENTS:**
+- Your niche/topic (e.g., "fitness coaching", "bakery", "software tools")
+- Available platforms (TikTok, Instagram, YouTube, or specific combinations)
+- Time budget for discovery (minimum 2 hours recommended)
+- Access to content search tools (browser + internet connection)
+
+**🔍 PROCESS:**
 - Search TikTok/Instagram/YouTube for "viral in [your niche]" and "trending [your topic]"
 - **Specific search terms**: "viral [niche] content", "trending [topic] videos", "most viewed [niche]"
 - **Performance benchmarks**: Minimum 500K views AND 5%+ engagement rate (likes + comments + shares ÷ views)
 - **Sample search results**: Find exactly 3 formats meeting these criteria
 - **Documentation requirements**: Track platform, creator handle, exact view count, engagement percentage, and post date
-- *Completion criteria*: 3 formats identified with verified performance data in spreadsheet format
+
+**📤 OUTPUT DELIVERABLES:**
+- Format discovery spreadsheet with 3 qualified formats
+- Each format entry includes: Platform, Creator, Views, Engagement %, Date, Content Type
+- Performance ranking (highest to lowest engagement rate)
+- Recommended format for next step (if clear winner)
+
+**✅ COMPLETION CRITERIA:** 3 formats identified with verified performance data in spreadsheet format
+**➡️ NEXT STEP**: Format Analysis (if checkpoint 1 passed)
 
 **🔴 CHECKPOINT 1: Format Validation**
 - Review your 3 identified formats against these criteria:
@@ -63,14 +79,32 @@ Different from adjacent skills: Unlike psychological-hook-framework which focuse
 - *User confirmation required*: "Are these 3 formats suitable for your content? (Yes/No/Replace one)"
 
 **Step 2: Format Analysis**
+
+**📥 INPUT REQUIREMENTS:**
+- Format discovery spreadsheet from Step 1
+- Video editing software with timeline capabilities
+- Stopwatch or timing tool
+- Audio analysis software (optional but recommended)
+- Selected format to analyze (or analyze all 3)
+
+**🔍 PROCESS:**
 - Break down each format into structural blueprint: hook (first 3 seconds), structure (story arc), pacing (editing style), visual elements, audio elements
 - **Hook timing**: Exact 0-3 seconds (measure with stopwatch)
 - **Structure breakpoints**: Map exact timing for each story arc segment (problem: 0-5s, journey: 5-20s, solution: 20-30s)
 - **Pacing specifications**: Cut duration (1-2 seconds per clip), transition effects (zoom, cut, wipe), music tempo (BPM: 120-140)
 - **Visual elements**: Specific colors, text fonts, overlay positions, camera angles
-- **Audio elements**: Exact audio track name, volume levels (music: -12dB, voice: -6dB), sound effects timing
+- **Audio elements**: Exact audio track name, volume levels (music: -12dB, voice: -6dB, sound effects timing)
 - **Template format**: Use spreadsheet with columns: Component | Timing | Description | Example | Must-Preserve
-- *Completion criteria*: Complete format blueprint spreadsheet with 20+ specific parameters measured
+
+**📤 OUTPUT DELIVERABLES:**
+- Format blueprint spreadsheet with 20+ specific parameters measured
+- Component checklist for exact reproduction
+- Visual reference screenshots showing key structural elements
+- Audio waveform analysis with timing markers
+- Production notes for equipment and software requirements
+
+**✅ COMPLETION CRITERIA:** Complete format blueprint spreadsheet with 20+ specific parameters measured
+**➡️ NEXT STEP**: Exact Reproduction (if checkpoint 2 passed)
 
 **🔴 CHECKPOINT 2: Analysis Verification**
 - Test your understanding by explaining the format blueprint to someone else
@@ -78,6 +112,15 @@ Different from adjacent skills: Unlike psychological-hook-framework which focuse
 - *User confirmation required*: "Can you confidently recreate this format exactly as analyzed? (Yes/No/Revise analysis)"
 
 **Step 3: Exact Reproduction**
+
+**📥 INPUT REQUIREMENTS:**
+- Format blueprint spreadsheet from Step 2
+- Video production equipment (camera, lighting, audio)
+- Video editing software with frame-accurate timeline
+- Content assets (your brand/product/information)
+- Audio tracks and sound effects library
+
+**🔍 PROCESS:**
 - Replicate format exactly without modifications or "improvements"
 - **Frame-by-frame matching**: Use video editor frame counter to match exact cut points (e.g., frame 457 = hook start)
 - **Beat-by-beat preservation**: Match audio waveform peaks with visual action points
@@ -92,9 +135,27 @@ Different from adjacent skills: Unlike psychological-hook-framework which focuse
   - Hook text: Change "[generic problem]" to "[your specific problem]"
   - Visuals: Replace products but keep same shot composition
   - Audio: Keep same music track, change only spoken words
-- *Completion criteria*: Video matches blueprint exactly within ±2 seconds tolerance for all timing elements
+
+**📤 OUTPUT DELIVERABLES:**
+- Final video following exact format blueprint
+- Production report documenting parameter compliance
+- Quality assurance checklist confirming structure preservation
+- Content asset inventory showing replacements made
+- Technical specifications file for future replication
+
+**✅ COMPLETION CRITERIA:** Video matches blueprint exactly within ±2 seconds tolerance for all timing elements
+**➡️ NEXT STEP**: Iteration & Scaling (if checkpoint 3 passed)
 
 **Step 4: Iteration & Scaling**
+
+**📥 INPUT REQUIREMENTS:**
+- Successfully reproduced video from Step 3
+- Performance analytics platform (native platform insights)
+- Content calendar for scheduling variations
+- Additional content assets for variations
+- Time budget for production iterations
+
+**🔍 PROCESS:**
 - Test same format with new angles and topics
 - **Variation parameters**: Create exactly 3 variations with different content but identical structure
   - Variation 1: Same format, different product/service
@@ -104,7 +165,15 @@ Different from adjacent skills: Unlike psychological-hook-framework which focuse
 - **Scaling criteria**: Continue scaling if Performance Score > 100 AND engagement rate > 5%
 - **Failure threshold**: Stop scaling if Performance Score drops by >30% for 2 consecutive variations
 - **Documentation requirements**: Track all metrics in spreadsheet with columns: Variation | Views | Likes | Comments | Shares | Performance Score | Status
-- *Completion criteria*: 3 variations tested with performance tracking spreadsheet completed and scaling decision made
+
+**📤 OUTPUT DELIVERABLES:**
+- Performance tracking spreadsheet with 3+ variations documented
+- Scaling decision report with data-driven recommendations
+- Format optimization insights for continuous improvement
+- Content calendar with successful format schedule
+- ROI analysis demonstrating format effectiveness
+
+**✅ COMPLETION CRITERIA:** 3 variations tested with performance tracking spreadsheet completed and scaling decision made
 
 **🔴 CHECKPOINT 3: Performance Review**
 - Analyze initial performance data:
