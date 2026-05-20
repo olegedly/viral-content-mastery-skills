@@ -49,9 +49,11 @@ Different from adjacent skills: Unlike psychological-hook-framework which focuse
 
 **Step 1: Format Discovery**
 - Search TikTok/Instagram/YouTube for "viral in [your niche]" and "trending [your topic]"
-- Find 3 formats with 500K+ views and 5%+ engagement rate
-- Document each format's performance metrics and platform source
-- *Completion criteria*: 3 formats identified with verified performance data
+- **Specific search terms**: "viral [niche] content", "trending [topic] videos", "most viewed [niche]"
+- **Performance benchmarks**: Minimum 500K views AND 5%+ engagement rate (likes + comments + shares ÷ views)
+- **Sample search results**: Find exactly 3 formats meeting these criteria
+- **Documentation requirements**: Track platform, creator handle, exact view count, engagement percentage, and post date
+- *Completion criteria*: 3 formats identified with verified performance data in spreadsheet format
 
 **🔴 CHECKPOINT 1: Format Validation**
 - Review your 3 identified formats against these criteria:
@@ -62,8 +64,13 @@ Different from adjacent skills: Unlike psychological-hook-framework which focuse
 
 **Step 2: Format Analysis**
 - Break down each format into structural blueprint: hook (first 3 seconds), structure (story arc), pacing (editing style), visual elements, audio elements
-- Create detailed template documenting all components
-- *Completion criteria*: Complete format blueprint document with all components specified
+- **Hook timing**: Exact 0-3 seconds (measure with stopwatch)
+- **Structure breakpoints**: Map exact timing for each story arc segment (problem: 0-5s, journey: 5-20s, solution: 20-30s)
+- **Pacing specifications**: Cut duration (1-2 seconds per clip), transition effects (zoom, cut, wipe), music tempo (BPM: 120-140)
+- **Visual elements**: Specific colors, text fonts, overlay positions, camera angles
+- **Audio elements**: Exact audio track name, volume levels (music: -12dB, voice: -6dB), sound effects timing
+- **Template format**: Use spreadsheet with columns: Component | Timing | Description | Example | Must-Preserve
+- *Completion criteria*: Complete format blueprint spreadsheet with 20+ specific parameters measured
 
 **🔴 CHECKPOINT 2: Analysis Verification**
 - Test your understanding by explaining the format blueprint to someone else
@@ -72,15 +79,32 @@ Different from adjacent skills: Unlike psychological-hook-framework which focuse
 
 **Step 3: Exact Reproduction**
 - Replicate format exactly without modifications or "improvements"
-- Copy frame-by-frame, beat-by-beat preserving all structural elements
-- Replace only the content (your brand/product/information) while keeping structure intact
-- *Completion criteria*: Content follows documented format exactly
+- **Frame-by-frame matching**: Use video editor frame counter to match exact cut points (e.g., frame 457 = hook start)
+- **Beat-by-beat preservation**: Match audio waveform peaks with visual action points
+- **Structure checklist**: Verify all 20+ parameters from blueprint spreadsheet are preserved
+  - Hook timing: 0:00-0:03 (±0.5 seconds)
+  - Problem section: 0:03-0:08 (±1 second)
+  - Journey section: 0:08-0:25 (±2 seconds)
+  - Solution section: 0:25-0:30 (±1 second)
+  - Visual overlays: Same position, same font, same color
+  - Audio levels: Music -12dB, voice -6dB, effects -8dB
+- **Content replacement rules**: Only swap brand/product information, keep all structural elements identical
+  - Hook text: Change "[generic problem]" to "[your specific problem]"
+  - Visuals: Replace products but keep same shot composition
+  - Audio: Keep same music track, change only spoken words
+- *Completion criteria*: Video matches blueprint exactly within ±2 seconds tolerance for all timing elements
 
 **Step 4: Iteration & Scaling**
 - Test same format with new angles and topics
-- Maintain successful structure while varying content
-- Document performance and continue scaling until performance drops significantly
-- *Completion criteria*: 3 variations tested with performance tracking established
+- **Variation parameters**: Create exactly 3 variations with different content but identical structure
+  - Variation 1: Same format, different product/service
+  - Variation 2: Same format, different hook text but same timing
+  - Variation 3: Same format, different location/environment but same pacing
+- **Performance tracking**: Use exact measurement formula: Performance Score = (Views × 0.4) + (Likes × 0.3) + (Comments × 0.2) + (Shares × 0.1)
+- **Scaling criteria**: Continue scaling if Performance Score > 100 AND engagement rate > 5%
+- **Failure threshold**: Stop scaling if Performance Score drops by >30% for 2 consecutive variations
+- **Documentation requirements**: Track all metrics in spreadsheet with columns: Variation | Views | Likes | Comments | Shares | Performance Score | Status
+- *Completion criteria*: 3 variations tested with performance tracking spreadsheet completed and scaling decision made
 
 **🔴 CHECKPOINT 3: Performance Review**
 - Analyze initial performance data:
