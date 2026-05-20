@@ -1,0 +1,63 @@
+{
+  "test_prompts": [
+    {
+      "type": "should_invoke",
+      "prompt": "I want to create consistent content 3-5 times per week but struggle with creative blocks and inconsistent quality.",
+      "expected_response": true,
+      "explanation": "Perfect use case - creating consistent, high-quality content through systematic processes rather than inspiration."
+    },
+    {
+      "type": "should_invoke",
+      "prompt": "I'm scaling my content creation from solo work to hiring an editor and need documented processes.",
+      "expected_response": true,
+      "explanation": "Scaling production requires systematic workflows that can be handed off to team members."
+    },
+    {
+      "type": "should_invoke",
+      "prompt": "I want to eliminate guesswork in my content creation and have repeatable systems that guarantee quality.",
+      "expected_response": true,
+      "explanation": "Direct request for systematic approach to replace creative guesswork - core of this skill."
+    },
+    {
+      "type": "should_not_invoke",
+      "prompt": "I'm creating experimental art pieces that need to be spontaneous and unplanned.",
+      "expected_response": false,
+      "explanation": "Experimental creative work requires spontaneity, not systematic processes."
+    },
+    {
+      "type": "should_not_invoke",
+      "prompt": "I need to create one promotional video for a specific event next week.",
+      "expected_response": false,
+      "explanation": "One-off content doesn't require the systematic scaling approach this skill provides."
+    },
+    {
+      "type": "should_not_invoke",
+      "prompt": "How do I brainstorm creative ideas for my content?",
+      "explanation": "Brainstorming and ideation require different skills than systematic production."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "I'm starting my content journey and want to build good habits from the beginning.",
+      "expected_response": true,
+      "explanation": "Starting with systematic processes early prevents bad habits and establishes consistency."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "I have expensive camera equipment and want to create professional-looking content.",
+      "expected_response": true,
+      "explanation": "Systematic production works regardless of equipment level - the skill emphasizes using what you have."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "I want to batch film multiple videos in one session to save time.",
+      "expected_response": true,
+      "explanation": "Batch production is a key component of the systematic approach outlined in this skill."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "I'm concerned that systematic content will feel robotic and lose authenticity.",
+      "expected_response": true,
+      "explanation": "The skill addresses this by maintaining authentic content within systematic structures."
+    }
+  ]
+}

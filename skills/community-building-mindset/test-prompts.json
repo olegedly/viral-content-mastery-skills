@@ -1,0 +1,64 @@
+{
+  "test_prompts": [
+    {
+      "type": "should_invoke",
+      "prompt": "I want to build a loyal following on Instagram that will buy from me eventually, not right now.",
+      "expected_response": true,
+      "explanation": "Perfect use case - building long-term audience relationships through community building rather than immediate sales."
+    },
+    {
+      "type": "should_invoke",
+      "prompt": "My LinkedIn content isn't getting engagement and I want to build relationships with my target audience.",
+      "expected_response": true,
+      "explanation": "Professional audience building requires community mindset shift from promotion to value provision."
+    },
+    {
+      "type": "should_invoke",
+      "prompt": "I'm transitioning from one-time marketing campaigns to building a sustainable online community.",
+      "expected_response": true,
+      "explanation": "Direct request for mindset shift from transactional to relational approach - core of this skill."
+    },
+    {
+      "type": "should_not_invoke",
+      "prompt": "I need to create a flash sale promotion that drives immediate sales within 24 hours.",
+      "expected_response": false,
+      "explanation": "Time-sensitive promotional campaigns require different approach than community building."
+    },
+    {
+      "type": "should_not_invoke",
+      "prompt": "How do I write a sales email that converts prospects to customers quickly?",
+      "expected_response": false,
+      "explanation": "Direct sales communication differs from community relationship building."
+    },
+    {
+      "type": "should_not_invoke",
+      "prompt": "I need to set up automated advertising campaigns for immediate ROI.",
+      "expected_response": false,
+      "explanation": "Paid advertising focuses on conversions rather than community building."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "I'm creating content for my B2B software company and want to establish thought leadership.",
+      "expected_response": true,
+      "explanation": "B2B thought leadership requires community building through expertise sharing and problem solving."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "My brand values authenticity and I want to connect with customers on a personal level.",
+      "expected_response": true,
+      "explanation": "Authentic brand building is exactly what community mindset facilitates - genuine connection over promotion."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "I want to create content that encourages user interaction and community participation.",
+      "expected_response": true,
+      "explanation": "Encouraging user interaction is a key outcome of successful community building mindset."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "I'm running a limited-time promotion and want to get as many sales as possible quickly.",
+      "expected_response": false,
+      "explanation": "Promotional focus contradicts community mindset which prioritizes relationships over immediate sales."
+    }
+  ]
+}

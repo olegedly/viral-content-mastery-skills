@@ -1,0 +1,64 @@
+{
+  "test_prompts": [
+    {
+      "type": "should_invoke",
+      "prompt": "My TikTok videos are getting views but very few likes and comments. How can I improve engagement?",
+      "expected_response": true,
+      "explanation": "Classic analytics problem - content is getting views but lacks engagement, requiring diagnosis of specific issue."
+    },
+    {
+      "type": "should_invoke",
+      "prompt": "I published Instagram content yesterday and it's not performing well. What specific metrics should I look at to fix it?",
+      "expected_response": true,
+      "explanation": "Direct request for analytics-based diagnosis of underperforming content - perfect use case."
+    },
+    {
+      "type": "should_invoke",
+      "prompt": "My LinkedIn posts get good view counts but people don't share or save them. How do I improve?",
+      "expected_response": true,
+      "explanation": "Specific engagement issue (low share/save rates) that requires diagnostic framework analysis."
+    },
+    {
+      "type": "should_not_invoke",
+      "prompt": "I need to create brand new social media content from scratch for my business.",
+      "expected_response": false,
+      "explanation": "Content creation requires different skills - this skill analyzes existing content performance."
+    },
+    {
+      "type": "should_not_invoke",
+      "prompt": "How do I set up my social media accounts for the first time?",
+      "expected_response": false,
+      "explanation": "Account setup is different from content performance analysis."
+    },
+    {
+      "type": "should_not_invoke",
+      "prompt": "I want to learn how to write better captions for my posts.",
+      "expected_response": false,
+      "explanation": "Copywriting skills are different from analytics-based performance diagnosis."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "I'm planning my content calendar for next month and want to know what types of content perform best.",
+      "expected_response": true,
+      "explanation": "Planning based on historical performance data falls within analytics framework scope."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "My content is getting good engagement but I want to scale it to reach more people. Should I analyze what's working?",
+      "expected_response": true,
+ "explanation": "Scaling successful content requires understanding what specific elements drive performance."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "I'm testing different posting times and want to see which gets the most views.",
+      "expected_response": true,
+      "explanation": "A/B testing different variables and measuring results is exactly what analytics framework does."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "I just published my first video and it's already getting some views. Should I analyze the performance now?",
+      "expected_response": false,
+      "explanation": "Content needs 24 hours of algorithm testing before proper diagnosis can occur."
+    }
+  ]
+}

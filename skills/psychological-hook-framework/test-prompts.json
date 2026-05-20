@@ -1,0 +1,64 @@
+{
+  "test_prompts": [
+    {
+      "type": "should_invoke",
+      "prompt": "My TikTok videos are getting very few views and I think my opening isn't compelling enough.",
+      "expected_response": true,
+      "explanation": "Classic hook problem - content isn't capturing attention in first 2 seconds, exactly what this skill addresses."
+    },
+    {
+      "type": "should_invoke",
+      "prompt": "People scroll past my Instagram Reels before watching. How do I make the first 3 seconds more engaging?",
+      "expected_response": true,
+      "explanation": "Direct request for hook optimization to combat scroll behavior, perfect use case."
+    },
+    {
+      "type": "should_invoke",
+      "prompt": "I want to create LinkedIn content that captures attention in the first sentence.",
+      "expected_response": true,
+      "explanation": "Professional content still needs psychological hooks to stand out in crowded feeds."
+    },
+    {
+      "type": "should_not_invoke",
+      "prompt": "I'm writing a technical manual for software developers that needs to be clear and straightforward.",
+      "expected_response": false,
+      "explanation": "Technical documentation requires clarity, not psychological trickery - boundary violation."
+    },
+    {
+      "type": "should_not_invoke",
+      "prompt": "I need to create a formal business presentation for executives that communicates data clearly.",
+      "expected_response": false,
+      "explanation": "Formal business communication values directness over psychological manipulation."
+    },
+    {
+      "type": "should_not_invoke",
+      "prompt": "How do I write clear instructions for assembling furniture?",
+      "expected_response": false,
+      "explanation": "Instructional content prioritizes clarity over engagement techniques."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "I'm creating educational content about complex topics and want to make it more engaging.",
+      "expected_response": true,
+      "explanation": "Educational content can benefit from psychological hooks to maintain attention while delivering value."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "My brand values authenticity and I'm concerned psychological hooks might feel manipulative.",
+      "expected_response": true,
+      "explanation": "Authentic brands can use psychological triggers that genuinely serve the audience's interests, not manipulate them."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "I'm testing different opening lines for my blog posts to see which gets more clicks.",
+      "expected_response": true,
+      "explanation": "Testing hooks for engagement optimization falls within this skill's scope even for written content."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "I want to start my video with 'Welcome to my channel' and introduce myself.",
+      "expected_response": false,
+      "explanation": "Self-introduction format doesn't use psychological triggers and would likely perform poorly according to this framework."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "test_prompts": [
+    {
+      "type": "should_invoke",
+      "prompt": "I'm creating TikTok content for my restaurant and only getting 200 views per video. I need to get more traction.",
+      "expected_response": true,
+      "explanation": "This is a classic case of low-performing content that needs the Format Steal System to identify and replicate proven food industry formats."
+    },
+    {
+      "type": "should_invoke", 
+      "prompt": "I want to create viral LinkedIn content for my B2B software company but don't know where to start.",
+      "expected_response": true,
+      "explanation": "Perfect use case for Format Steal System - finding and replicating proven B2B content formats that establish authority."
+    },
+    {
+      "type": "should_invoke",
+      "prompt": "My fitness coaching Instagram posts aren't getting engagement. What formats should I copy?",
+      "expected_response": true,
+      "explanation": "Direct request for format copying in fitness niche - exactly what this skill addresses."
+    },
+    {
+      "type": "should_not_invoke",
+      "prompt": "I need to create original artwork for my gallery exhibition that showcases my unique style.",
+      "expected_response": false,
+      "explanation": "This requires originality and creativity, not format copying - boundary violation."
+    },
+    {
+      "type": "should_not_invoke",
+      "prompt": "How do I write a patent application for my new invention?",
+      "expected_response": false,
+      "explanation": "Legal/technical documentation requires originality, not format copying."
+    },
+    {
+      "type": "should_not_invoke",
+      "prompt": "I want to create poetry that expresses my personal feelings and experiences.",
+      "expected_response": false,
+      "explanation": "Creative writing for personal expression requires authenticity, not format replication."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "I'm starting a new product launch and want to create marketing content that stands out from competitors.",
+      "expected_response": true,
+      "explanation": "Marketing content can benefit from format copying even for new products, as long as it's not legally protected content."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "I'm an author writing my first novel and want to understand successful book structures to improve my writing.",
+      "expected_response": true,
+      "explanation": "Learning from successful formats is acceptable in creative writing contexts, though the skill's focus is on social media content."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "My content is getting good engagement but I want to scale it to reach more people. Should I copy formats from other creators?",
+      "expected_response": true,
+      "explanation": "Scaling successful content is exactly what Format Steal System is designed for."
+    },
+    {
+      "type": "boundary_fuzzy",
+      "prompt": "I'm concerned that copying formats will make my content feel unoriginal and inauthentic to my brand.",
+      "expected_response": true,
+      "explanation": "This is a common concern the skill addresses - format copying maintains structure while allowing authentic content insertion."
+    }
+  ]
+}
