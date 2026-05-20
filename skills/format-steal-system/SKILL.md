@@ -53,10 +53,22 @@ Different from adjacent skills: Unlike psychological-hook-framework which focuse
 - Document each format's performance metrics and platform source
 - *Completion criteria*: 3 formats identified with verified performance data
 
+**🔴 CHECKPOINT 1: Format Validation**
+- Review your 3 identified formats against these criteria:
+  - Does the format align with your brand voice and values?
+  - Do you have the necessary skills/experience to execute this format?
+  - Is the platform appropriate for your target audience?
+- *User confirmation required*: "Are these 3 formats suitable for your content? (Yes/No/Replace one)"
+
 **Step 2: Format Analysis**
 - Break down each format into structural blueprint: hook (first 3 seconds), structure (story arc), pacing (editing style), visual elements, audio elements
 - Create detailed template documenting all components
 - *Completion criteria*: Complete format blueprint document with all components specified
+
+**🔴 CHECKPOINT 2: Analysis Verification**
+- Test your understanding by explaining the format blueprint to someone else
+- Verify you can identify all key components: hook timing, structure flow, editing patterns
+- *User confirmation required*: "Can you confidently recreate this format exactly as analyzed? (Yes/No/Revise analysis)"
 
 **Step 3: Exact Reproduction**
 - Replicate format exactly without modifications or "improvements"
@@ -69,6 +81,13 @@ Different from adjacent skills: Unlike psychological-hook-framework which focuse
 - Maintain successful structure while varying content
 - Document performance and continue scaling until performance drops significantly
 - *Completion criteria*: 3 variations tested with performance tracking established
+
+**🔴 CHECKPOINT 3: Performance Review**
+- Analyze initial performance data:
+  - Is engagement rate above 5% (industry benchmark)?
+  - Are views growing consistently across variations?
+  - Is audience engagement positive and relevant?
+- *User confirmation required*: "Should we continue scaling this format? (Yes/No/Pivot to new format)"
 
 ## B — Boundary
 
